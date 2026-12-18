@@ -1,0 +1,28 @@
+# Credenziali e configurazione locale
+.env
+# TOGLI questa riga solo dopo aver spostato le credenziali fuori da Costants.py
+Utils/Costants.py
+
+# Sessione Telethon (contiene l'accesso al tuo account Telegram)
+*.session
+*.session-journal
+
+# Database Access
+*.accdb
+*.laccdb
+*.mdb
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Log
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
