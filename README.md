@@ -1,3 +1,4 @@
+![Logo di Sentia](logo.png)
 # TradeLab
 
 Sistema in Python per gestire una collezione di bot di trading su **MetaTrader 5**, pensato per girare 24 ore su 24 e riavviarsi il meno possibile.
