@@ -1,6 +1,6 @@
 import MetaTrader5 as mt5
 from GeneralUtils import log
-from Utils.Constants import *
+from Utils.ConstantsGIT import *
 
 def calculate_volume_from_capital(symbol: str, capitale_allocato: float, operation: str) -> float:
     # 1. Inizializzazione della connessione con MT5

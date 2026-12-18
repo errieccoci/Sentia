@@ -8,7 +8,7 @@ from collections import OrderedDict
 from datetime import datetime
 import json
 import datetime as dt
-from Utils.Constants import *
+from Utils.ConstantsGIT import *
 import pytz
 import inspect
 import pandas as pd

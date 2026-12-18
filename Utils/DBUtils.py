@@ -1,5 +1,5 @@
 import pyodbc as pdb
-from Utils.Constants import DB_PATH
+from Utils.ConstantsGIT import DB_PATH
 
 def create_conn_db(path = DB_PATH):
     conn_str = (

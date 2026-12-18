@@ -1,7 +1,7 @@
 from Utils.DBUtils import *
 from telethon import TelegramClient
 from telethon import events
-from Utils.Constants import *
+from Utils.ConstantsGIT import *
 from Utils.GeneralUtils import *
 import asyncio
 from concurrent.futures import ThreadPoolExecutor

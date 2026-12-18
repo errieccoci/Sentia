@@ -1,4 +1,4 @@
-from Constants import GEMINI_MODEL, GEMINI_API_KEY, TELEGRAM_BOT_TYPE, GEMINI_PROMPT
+from Utils.ConstantsGIT import GEMINI_MODEL, GEMINI_API_KEY, TELEGRAM_BOT_TYPE, GEMINI_PROMPT
 from google import genai
 from BotsOperateFunctions import *
 from BotClasses import *

@@ -5,7 +5,7 @@ import numpy as np
 from BotClasses import Bot, BotAIGeneral
 from GeneralUtils import gemini_send_rtext, gemini_extract
 from Utils.VolumeUtils import calculate_volume_from_capital
-from Utils.Constants import *
+from Utils.ConstantsGIT import *
 from abc import ABC, abstractmethod
 
 class Strategy(ABC):
